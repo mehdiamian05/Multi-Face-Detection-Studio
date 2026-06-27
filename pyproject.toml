@@ -1,0 +1,20 @@
+[project]
+name = "multi-face-detection-studio"
+version = "0.1.0"
+description = "Laptop-friendly multi-face detection with OpenCV YuNet."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.45.0,<1.59.0",
+  "numpy>=1.26.0,<2.0.0",
+  "opencv-python==4.9.0.80",
+  "pandas>=2.2.0,<3.0.0",
+  "pyarrow>=16.0.0,<20.0.0",
+  "pillow>=10.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
